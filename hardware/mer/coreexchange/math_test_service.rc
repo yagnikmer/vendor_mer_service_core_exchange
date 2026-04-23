@@ -1,0 +1,6 @@
+service math_test_service /vendor/bin/math_test_service
+    class hal
+    user system
+    group system
+    oneshot
+    seclabel u:r:math_test_service:s0

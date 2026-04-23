@@ -1,0 +1,24 @@
+cc_binary {
+    name: "math_test_service",
+    vendor: true,
+
+    srcs: [
+        "main.cpp",
+        "src/MathTestService.cpp",
+    ],
+
+    header_libs: [
+        "math_test_headers",
+    ],
+
+    shared_libs: [
+        "libbinder",
+        "libutils",
+        "liblog",
+        "vendor.mer.coreexchange-ndk",
+    ],
+
+    include_dirs: [
+        "hardware/mer/coreexchange/include",
+    ],
+}
